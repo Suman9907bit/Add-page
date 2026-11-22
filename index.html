@@ -414,6 +414,48 @@ body{
   #services::after,#app-benefits::after,.why-section::after{animation:none}
 }
 
+
+/* Welcome popup with a clear, responsive brand photo */
+.notice{z-index:10000;padding:18px;overflow-y:auto}
+.notice-card{
+  max-width:440px;width:min(100%,440px);padding:0;overflow:hidden;
+  border-radius:22px;background:#fff;text-align:center;
+  animation:josNoticeIn .35s ease both
+}
+.notice-photo-wrap{
+  width:100%;height:210px;display:grid;place-items:center;
+  padding:18px;background:linear-gradient(135deg,#e8fbfb,#f5fcff);
+  border-bottom:1px solid #d8eeee
+}
+.notice-photo{
+  display:block;width:100%;height:100%;max-width:100%;
+  object-fit:contain;object-position:center;border-radius:12px
+}
+.notice-body{padding:22px 25px 25px}
+.notice-kicker{
+  display:inline-block;margin-bottom:7px;padding:5px 11px;
+  border-radius:30px;background:#e3f8f7;color:#087f8c;
+  font-size:10px;font-weight:900;letter-spacing:1.8px
+}
+.notice-body h3{margin:0 0 9px;color:#12303b;font-size:22px;line-height:1.25}
+.notice-body p{margin:0 0 18px;color:#58717a;font-size:13px;line-height:1.65}
+.notice-body button{min-height:44px;padding:11px 20px;font-weight:750}
+@keyframes josNoticeIn{
+  from{opacity:0;transform:translateY(14px) scale(.97)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+.dark .notice-card{background:#10272e}
+.dark .notice-body h3{color:#e5f4f6}
+.dark .notice-body p{color:#b7cbd0}
+.dark .notice-photo-wrap{background:linear-gradient(135deg,#153941,#10272e);border-color:#31515a}
+@media(max-width:560px){
+  .notice{padding:14px}
+  .notice-photo-wrap{height:175px;padding:14px}
+  .notice-body{padding:19px 18px 21px}
+  .notice-body h3{font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){.notice-card{animation:none}}
+
 </style>
 <script type="application/ld+json">
 {
@@ -493,7 +535,13 @@ body{
 </main>
 <footer class="footer"><div class="footer-inner"><div><a class="brand" href="https://suman9907bit.github.io/Add-page/"><span class="brand-mark">JOS</span><span class="brand-name" style="color:white">Jana Online Service<small style="color:#b5d7da">DIGITAL SOLUTIONS &amp; SUPPORT</small></span></a><p>Useful website links and online tools in one place. সহজে কাজের পেজে পৌঁছান। Jana Online Service is an independent access platform, not a government service provider.</p><div class="socials"><a href="https://www.facebook.com/share/1E3x1BkLnZ/" aria-label="Facebook">f</a><a href="https://suman9907bit.github.io/internet-page/" aria-label="Social media">◎</a><a href="https://www.youtube.com/@Statusforsanjuvaia" aria-label="YouTube">▶</a><a href="https://wa.me/919907992247" aria-label="WhatsApp">◉</a></div></div><div><h3>Quick links</h3><div class="footer-links"><a href="https://suman9907bit.github.io/Add-page/">Home</a><a href="https://suman9907bit.github.io/Addpages/">About</a><a href="https://suman9907bit.github.io/JOS/">Services</a><a href="https://suman9907bit.github.io/Gellary/">Gallery</a><a href="https://suman9907bit.github.io/Contact/">Contact</a></div></div><div><h3>Useful information</h3><div class="footer-links"><a href="https://suman9907bit.github.io/Ratechart/">Rate Chart</a><a href="https://suman9907bit.github.io/Improtentservice/">Important Services</a><a href="https://suman9907bit.github.io/syber-information/">Cyber Info</a><a href="https://suman9907bit.github.io/visitigcard/">Visiting Card</a><a href="https://suman9907bit.github.io/appfdgfdgdsgfdsgsdgs/">User Login</a></div></div></div><div class="copyright">© <span id="year">2026</span> Jana Online Service. All rights reserved.</div></footer>
 <div class="floating"><a class="float-btn whatsapp" href="https://wa.me/919907992247" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">◉</a><a class="float-btn" href="tel:+919907992247" aria-label="Call us">☎</a></div><button class="to-top" id="toTop" aria-label="Back to top" style="display: none;">↑</button>
-<div class="notice" id="notice"><div class="notice-card"><h3>Welcome to Jana Online Service</h3><p>Find useful online work links and tools in one place. This platform only helps you access relevant websites; it does not provide government services.</p><button id="closeNotice">Continue to website</button></div></div>
+<div class="notice" id="notice">
+  <div class="notice-card notice-photo-only">
+    <img class="notice-photo notice-photo-only-img" id="closeNotice"
+         src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RBJz8JVjLOZ9-av9Hu68s1L0a6LUYCd1T2Y1InWKNaXQSopVywyocAgXx6iIboMJ0m9t5UbOXh5XfZwzHk0yx2u90UhDXNGUvxBfDn7_vsmJSIZx3Ojcq_tE_WQ7TynWZz8b-3lYOev5IB=s680-w680-h510-rw"
+         alt="Close popup" title="Click photo to continue" loading="eager" role="button" tabindex="0">
+  </div>
+</div>
 <script>
 
 
@@ -592,3 +640,12 @@ if(!sessionStorage.getItem('jos-notice-dismissed'))setTimeout(()=>document.getEl
 </script>
 
 </body></html>
+<style>
+/* Photo-only welcome popup: replace the URL in the img src above to change this photo */
+.notice-card.notice-photo-only{width:min(92vw,520px);max-width:520px;padding:0;background:transparent;border:0;box-shadow:none;overflow:visible}
+.notice-photo-only-img{display:block;width:100%;height:auto;max-height:78vh;object-fit:contain;border-radius:14px;cursor:pointer;box-shadow:0 22px 70px rgba(0,0,0,.35)}
+@media(max-width:560px){.notice-card.notice-photo-only{width:min(94vw,440px)}.notice-photo-only-img{max-height:75vh}}
+</style>
+<script>
+document.getElementById('closeNotice').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();document.getElementById('closeNotice').click()}});
+</script>
