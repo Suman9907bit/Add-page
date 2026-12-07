@@ -835,13 +835,55 @@ body{letter-spacing:.005em;-webkit-font-smoothing:antialiased}
 </main>
 <footer class="footer"><div class="footer-inner"><div><a class="brand" href="https://suman9907bit.github.io/Add-page/"><span class="brand-mark">JOS</span><span class="brand-name" style="color:white">Jana Online Service<small style="color:#b5d7da">DIGITAL SOLUTIONS &amp; SUPPORT</small></span></a><p>Useful website links and online tools in one place. সহজে কাজের পেজে পৌঁছান। Jana Online Service is an independent access platform, not a government service provider.</p><div class="socials"><a aria-label="Facebook" href="https://www.facebook.com/share/1E3x1BkLnZ/">f</a><a aria-label="Social media" href="https://suman9907bit.github.io/internet-page/">◎</a><a aria-label="YouTube" href="https://www.youtube.com/@Statusforsanjuvaia">▶</a><a aria-label="WhatsApp" href="https://wa.me/919907992247">◉</a></div></div><div><h3>Quick links</h3><div class="footer-links"><a href="https://suman9907bit.github.io/Add-page/">Home</a><a href="https://suman9907bit.github.io/Addpages/">About</a><a href="https://suman9907bit.github.io/JOS/">Services</a><a href="https://suman9907bit.github.io/Gellary/">Gallery</a><a href="https://suman9907bit.github.io/Contact/">Contact</a></div></div><div><h3>Useful information</h3><div class="footer-links"><a href="https://suman9907bit.github.io/Ratechart/">Rate Chart</a><a href="https://suman9907bit.github.io/Improtentservice/">Important Services</a><a href="https://suman9907bit.github.io/syber-information/">Cyber Info</a><a href="https://suman9907bit.github.io/visitigcard/">Visiting Card</a><a href="https://suman9907bit.github.io/appfdgfdgdsgfdsgsdgs/">User Login</a></div></div></div><div class="copyright">© <span id="year">2026</span> Jana Online Service. All rights reserved.</div></footer>
 <div class="jos-contact-float" id="josContactFloat">
-  <div class="jos-contact-options" id="josContactOptions" aria-hidden="true">
+<a class="jos-virtual-call-btn" href="https://suman9907bit.github.io/JOS-calling-/" target="_blank" rel="noopener noreferrer" aria-label="Open JOS Virtual Call">
+    <span class="jos-virtual-call-icon" aria-hidden="true">▣</span>
+    <span class="jos-virtual-call-text"><strong>Virtual Call</strong><small>JOS Communication</small></span>
+    <span class="jos-virtual-call-arrow" aria-hidden="true">↗</span>
+  </a>
+    <div class="jos-contact-options" id="josContactOptions" aria-hidden="true">
     <a class="jos-contact-option jos-call-option" href="tel:+919907992247" aria-label="Call Jana Online Service"><span class="jos-option-icon">☎</span><span>Call</span></a>
     <a class="jos-contact-option jos-wa-option" href="https://wa.me/919907992247" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Jana Online Service"><span class="jos-option-icon">◉</span><span>WhatsApp</span></a>
     <a class="jos-contact-option jos-mail-option" href="mailto:janaonlineservice4@gmail.com" aria-label="Email Jana Online Service"><span class="jos-option-icon">✉</span><span>Email</span></a>
   </div>
   <button class="jos-contact-main" id="josContactToggle" type="button" aria-expanded="false" aria-controls="josContactOptions"><span class="jos-contact-main-icon">✆</span><span class="jos-contact-main-label">Contact</span></button>
-</div><button aria-label="Back to top" class="to-top" id="toTop" style="display: none;">↑</button>
+</div>
+<!-- JOS Sound & Communication Hub: three quick actions under one main button -->
+<div class="jos-quick-hub" id="josQuickHub">
+  <div class="jos-quick-panel" id="josQuickPanel" aria-hidden="true">
+    <div class="jos-quick-item" id="josQuickWelcome"><span class="jos-quick-label">Welcome Sound</span></div>
+    <div class="jos-quick-item" id="josQuickVoice"><span class="jos-quick-label">Voice Guide</span></div>
+    <div class="jos-quick-item" id="josQuickVirtual"><span class="jos-quick-label">Virtual Call</span></div>
+  </div>
+  <button class="jos-quick-main" id="josQuickToggle" type="button" aria-expanded="false" aria-controls="josQuickPanel">
+    <span class="jos-quick-main-icon">♫</span><span>JOS Connect</span><span class="jos-quick-chevron">⌃</span>
+  </button>
+</div>
+<script>
+(function(){
+ function init(){
+  const hub=document.getElementById('josQuickHub');
+  if(!hub)return;
+  const welcome=document.getElementById('josEntrySound');
+  const voice=document.getElementById('josVoiceButton');
+  const virtual=document.querySelector('.jos-virtual-call-btn');
+  if(welcome)document.getElementById('josQuickWelcome').appendChild(welcome);
+  if(voice)document.getElementById('josQuickVoice').appendChild(voice);
+  if(virtual)document.getElementById('josQuickVirtual').appendChild(virtual);
+  const toggle=document.getElementById('josQuickToggle');
+  const panel=document.getElementById('josQuickPanel');
+  toggle.addEventListener('click',function(){
+    const open=hub.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',String(open));
+    panel.setAttribute('aria-hidden',String(!open));
+    toggle.querySelector('.jos-quick-chevron').textContent=open?'⌄':'⌃';
+  });
+  document.addEventListener('click',function(e){if(!hub.contains(e.target)){hub.classList.remove('open');toggle.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');toggle.querySelector('.jos-quick-chevron').textContent='⌃';}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){hub.classList.remove('open');toggle.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');toggle.querySelector('.jos-quick-chevron').textContent='⌃';}});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+</script>
+<button aria-label="Back to top" class="to-top" id="toTop" style="display: none;">↑</button>
 <div class="notice" id="notice">
 <div class="notice-card notice-photo-only">
 <img alt="Close popup" class="notice-photo notice-photo-only-img" id="closeNotice" loading="eager" role="button" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RBJz8JVjLOZ9-av9Hu68s1L0a6LUYCd1T2Y1InWKNaXQSopVywyocAgXx6iIboMJ0m9t5UbOXh5XfZwzHk0yx2u90UhDXNGUvxBfDn7_vsmJSIZx3Ojcq_tE_WQ7TynWZz8b-3lYOev5IB=s680-w680-h510-rw" tabindex="0" title="Click photo to continue"/>
@@ -1533,22 +1575,39 @@ if(!sessionStorage.getItem('jos-notice-dismissed'))setTimeout(()=>document.getEl
 @media(max-width:480px){.jos-contact-float{right:14px;bottom:15px}.jos-contact-main{height:49px;min-width:108px}.jos-contact-option{min-width:136px}}
 @media(prefers-reduced-motion:reduce){.jos-contact-main:before,.jos-contact-option:before{animation:none!important}.jos-contact-options,.jos-contact-option,.jos-contact-main{transition:none!important}}
 </style>
-<script>
+<script id="jos-contact-menu-fixed-script">
 (function(){
- const wrap=document.getElementById('josContactFloat');
- const toggle=document.getElementById('josContactToggle');
- const options=document.getElementById('josContactOptions');
- if(!wrap||!toggle||!options)return;
- function setOpen(open){
-   wrap.classList.toggle('open',open);
-   toggle.setAttribute('aria-expanded',String(open));
-   options.setAttribute('aria-hidden',String(!open));
-   toggle.querySelector('.jos-contact-main-icon').textContent=open?'×':'✆';
-   toggle.querySelector('.jos-contact-main-label').textContent=open?'Close':'Contact';
- }
- toggle.addEventListener('click',function(){setOpen(!wrap.classList.contains('open'));});
- document.addEventListener('click',function(event){if(!wrap.contains(event.target))setOpen(false);});
- document.addEventListener('keydown',function(event){if(event.key==='Escape')setOpen(false);});
+  function initJOSContactMenu(){
+    const wrap=document.getElementById('josContactFloat');
+    const toggle=document.getElementById('josContactToggle');
+    const options=document.getElementById('josContactOptions');
+    if(!wrap||!toggle||!options||toggle.dataset.josReady==='1')return;
+    toggle.dataset.josReady='1';
+    const icon=toggle.querySelector('.jos-contact-main-icon');
+    const label=toggle.querySelector('.jos-contact-main-label');
+    function setOpen(open){
+      wrap.classList.toggle('open',open);
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+      options.setAttribute('aria-hidden',open?'false':'true');
+      if(icon)icon.textContent=open?'×':'✆';
+      if(label)label.textContent=open?'Close':'Contact';
+    }
+    toggle.addEventListener('click',function(event){
+      event.preventDefault();
+      event.stopPropagation();
+      setOpen(!wrap.classList.contains('open'));
+    });
+    options.addEventListener('click',function(event){event.stopPropagation();});
+    document.addEventListener('click',function(event){
+      if(!wrap.contains(event.target))setOpen(false);
+    });
+    document.addEventListener('keydown',function(event){
+      if(event.key==='Escape')setOpen(false);
+    });
+    setOpen(false);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initJOSContactMenu,{once:true});
+  else initJOSContactMenu();
 })();
 </script>
 \n
@@ -1593,6 +1652,78 @@ if(!sessionStorage.getItem('jos-notice-dismissed'))setTimeout(()=>document.getEl
 }
 @media(prefers-reduced-motion:reduce){
   .notice,.notice-card.notice-photo-only,.notice-photo-only-img{transition:none!important;filter:none!important}
+}
+</style>
+
+
+<style id="jos-virtual-call-and-button-polish">
+.jos-virtual-call-btn{position:relative;isolation:isolate;display:flex;align-items:center;gap:11px;min-width:190px;min-height:60px;padding:8px 14px 8px 9px;border:1px solid rgba(255,255,255,.72);border-radius:999px;color:#fff!important;text-decoration:none!important;background:linear-gradient(120deg,#075b66,#087f8c 52%,#13aaa9);box-shadow:0 12px 30px rgba(4,69,79,.28),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .22s ease,box-shadow .22s ease,filter .22s ease}
+.jos-virtual-call-btn:before{content:"";position:absolute;inset:-4px;border:1.5px solid rgba(18,183,185,.45);border-radius:inherit;pointer-events:none;animation:josVirtualCallPulse 2.7s ease-out infinite}
+.jos-virtual-call-btn:hover{transform:translateY(-3px);filter:saturate(1.12);box-shadow:0 17px 35px rgba(4,69,79,.34)}
+.jos-virtual-call-btn:active{transform:scale(.97)}
+.jos-virtual-call-icon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#8df2e9,#28c6c2);color:#064e59;font-size:21px;font-weight:900;box-shadow:0 5px 13px rgba(0,0,0,.16)}
+.jos-virtual-call-text{display:flex;flex:1;flex-direction:column;line-height:1.2;gap:4px}.jos-virtual-call-text strong{font-size:13px;font-weight:900;letter-spacing:.2px}.jos-virtual-call-text small{font-size:10px;color:#d7ffff;font-weight:650;letter-spacing:.35px}.jos-virtual-call-arrow{font-size:17px;font-weight:900;color:#c9fffa;padding-right:3px}
+.jos-contact-main,.jos-contact-option,.jos-virtual-call-btn{ -webkit-tap-highlight-color:transparent}
+.jos-contact-main:focus-visible,.jos-contact-option:focus-visible,.jos-virtual-call-btn:focus-visible,.btn:focus-visible,.login-btn:focus-visible,button:focus-visible{outline:3px solid rgba(24,185,181,.48);outline-offset:3px}
+button,.btn,.login-btn{transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease,border-color .2s ease}
+button:active,.btn:active,.login-btn:active{transform:translateY(1px) scale(.985)}
+.slider-arrow,.icon-btn,.menu-btn,.to-top,.notice-card button{box-shadow:0 6px 16px rgba(5,65,76,.12);transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.slider-arrow:hover,.icon-btn:hover,.menu-btn:hover,.to-top:hover,.notice-card button:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(5,65,76,.18)}
+@keyframes josVirtualCallPulse{0%{transform:scale(1);opacity:.72}78%,100%{transform:scale(1.12);opacity:0}}
+.dark .jos-virtual-call-btn{border-color:#6aaeb2;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+@media(max-width:480px){.jos-contact-float{right:14px;bottom:15px;gap:11px}.jos-virtual-call-btn{min-width:174px;min-height:55px;padding:7px 12px 7px 8px;gap:9px}.jos-virtual-call-icon{width:39px;height:39px;flex-basis:39px}.jos-virtual-call-text strong{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.jos-virtual-call-btn,.jos-virtual-call-btn:before{animation:none!important;transition:none!important}}
+</style>
+
+<style id="jos-quick-hub-style">
+/* One compact launcher with exactly three sub-actions */
+.jos-quick-hub{position:fixed;right:18px;bottom:18px;z-index:10050;display:flex;flex-direction:column;align-items:flex-end;gap:12px;font-family:inherit}
+.jos-quick-main{display:flex;align-items:center;justify-content:center;gap:10px;min-width:158px;height:54px;padding:0 17px;border:1px solid rgba(255,255,255,.72);border-radius:999px;background:linear-gradient(125deg,#075b66,#087f8c 55%,#16b8b2);color:#fff;font-size:14px;font-weight:850;letter-spacing:.2px;box-shadow:0 12px 30px rgba(4,69,79,.3),inset 0 1px 0 rgba(255,255,255,.25);cursor:pointer;transition:transform .22s ease,box-shadow .22s ease}
+.jos-quick-main:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(4,69,79,.36)}
+.jos-quick-main-icon{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.18);font-size:21px}
+.jos-quick-chevron{font-size:17px;margin-left:2px;transition:transform .2s ease}
+.jos-quick-panel{display:flex;flex-direction:column;align-items:flex-end;gap:10px;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(12px) scale(.96);transform-origin:bottom right;transition:opacity .22s ease,transform .22s ease,visibility .22s ease}
+.jos-quick-hub.open .jos-quick-panel{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0) scale(1)}
+.jos-quick-item{display:flex;align-items:center;justify-content:flex-end;gap:10px;min-height:49px;padding:5px 8px 5px 13px;border:1px solid rgba(255,255,255,.8);border-radius:999px;background:rgba(255,255,255,.97);box-shadow:0 8px 22px rgba(5,65,76,.17);}
+.jos-quick-label{order:0;color:#17454c;font-size:12px;font-weight:850;white-space:nowrap}
+.jos-quick-item button,.jos-quick-item a{position:static!important;inset:auto!important;width:38px!important;height:38px!important;min-width:38px!important;min-height:38px!important;margin:0!important;padding:0!important;border:0!important;border-radius:50%!important;display:grid!important;place-items:center!important;box-shadow:none!important;transform:none!important;animation:none!important;text-decoration:none!important}
+.jos-quick-item #josEntrySound{background:linear-gradient(145deg,#0b9da5,#075b66)!important;color:#fff!important}
+.jos-quick-item #josVoiceButton{background:linear-gradient(145deg,#147f91,#075b66)!important;color:#fff!important}
+.jos-quick-item .jos-virtual-call-btn{background:linear-gradient(145deg,#18b9b5,#087f8c)!important;color:#fff!important;font-size:17px!important}
+.jos-quick-item .jos-virtual-call-text,.jos-quick-item .jos-virtual-call-arrow{display:none!important}
+.jos-quick-item .jos-virtual-call-icon{width:38px!important;height:38px!important;flex-basis:38px!important;background:transparent!important;color:#fff!important;box-shadow:none!important;font-size:20px!important}
+.jos-quick-item #josEntrySound .jos-sound-tip{display:none!important}
+#josVoiceHint{right:76px!important;bottom:88px!important}
+.jos-contact-float{bottom:88px!important;z-index:10040!important}
+@media(max-width:560px){.jos-quick-hub{right:14px;bottom:14px}.jos-quick-main{height:50px;min-width:148px;font-size:13px}.jos-contact-float{bottom:78px!important;right:14px!important}}
+@media(prefers-reduced-motion:reduce){.jos-quick-main,.jos-quick-panel,.jos-quick-chevron{transition:none!important}}
+</style>
+
+
+<style id="jos-contact-menu-visibility-fix">
+/* Keep all three contact actions visible and clickable when Contact is opened */
+#josContactFloat{z-index:10080!important;isolation:isolate}
+#josContactFloat .jos-contact-options{display:flex!important;flex-direction:column!important;gap:10px!important;max-height:min(55vh,260px);overflow:visible;}
+#josContactFloat.open .jos-contact-options{opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:translateY(0) scale(1)!important;}
+#josContactFloat:not(.open) .jos-contact-options{opacity:0!important;visibility:hidden!important;pointer-events:none!important;}
+#josContactFloat .jos-contact-option{display:flex!important;visibility:visible;pointer-events:auto;min-height:50px;position:relative;z-index:1;}
+#josContactFloat .jos-contact-main{position:relative;z-index:2;cursor:pointer;touch-action:manipulation;}
+@media(max-width:560px){#josContactFloat{bottom:78px!important;right:14px!important}#josContactFloat .jos-contact-option{min-width:145px;}}
+</style>
+
+<style id="jos-contact-above-connect-fix">
+/* When JOS Connect expands, lift the Contact control and its menu above it. */
+@supports selector(body:has(#josQuickHub.open)){
+  body:has(#josQuickHub.open) #josContactFloat{
+    bottom:270px!important;
+    z-index:10120!important;
+    transition:bottom .28s ease!important;
+  }
+}
+@media(max-width:560px){
+  @supports selector(body:has(#josQuickHub.open)){
+    body:has(#josQuickHub.open) #josContactFloat{bottom:252px!important;right:14px!important;}
+  }
 }
 </style>
 
